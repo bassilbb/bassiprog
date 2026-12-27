@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="40" x2="579" y2="401" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#152F56"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="card" x1="203" y1="105" x2="430" y2="347" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#31D2F5"/>
+      <stop offset="1" stop-color="#3974FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="105" cy="330" r="115" fill="#168BE0" fill-opacity=".1"/>
+  <rect x="67" y="88" width="333" height="236" rx="17" fill="#0B172B" stroke="#416184" stroke-width="2"/>
+  <path d="M67 128h333" stroke="#416184"/>
+  <circle cx="90" cy="108" r="5" fill="#FF7187"/>
+  <circle cx="108" cy="108" r="5" fill="#FFC767"/>
+  <circle cx="126" cy="108" r="5" fill="#43D9B3"/>
+  <rect x="87" y="148" width="115" height="157" rx="10" fill="#102541"/>
+  <text x="102" y="171" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="10" font-weight="700">OVERVIEW</text>
+  <path d="M102 191h83M102 207h63M102 228h83M102 244h63" stroke="#55789E" stroke-linecap="round" stroke-width="5"/>
+  <rect x="102" y="266" width="49" height="24" rx="12" fill="#1C4778"/>
+  <rect x="216" y="148" width="164" height="72" rx="10" fill="#102541"/>
+  <text x="233" y="172" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="10" font-weight="700">WEEKLY ACTIVITY</text>
+  <path d="M235 205v-12m27 12v-23m27 23v-31m27 31v-18m27 18v-39" stroke="url(#card)" stroke-linecap="round" stroke-width="9"/>
+  <rect x="216" y="232" width="164" height="73" rx="10" fill="#102541"/>
+  <circle cx="250" cy="268" r="20" stroke="#43D9FF" stroke-width="7"/>
+  <path d="M250 248a20 20 0 0 1 19 26" stroke="#477AFF" stroke-linecap="round" stroke-width="7"/>
+  <path d="M283 259h76M283 274h53M283 288h69" stroke="#55789E" stroke-linecap="round" stroke-width="5"/>
+  <rect x="425" y="49" width="151" height="317" rx="28" fill="#071426" stroke="#91B4D5" stroke-width="2"/>
+  <rect x="436" y="73" width="129" height="268" rx="18" fill="#0E203A"/>
+  <rect x="472" y="59" width="57" height="8" rx="4" fill="#527294"/>
+  <rect x="448" y="91" width="105" height="64" rx="12" fill="url(#card)" fill-opacity=".9"/>
+  <text x="460" y="112" fill="#EAF8FF" font-family="Arial, sans-serif" font-size="9" font-weight="700">WELCOME BACK</text>
+  <path d="M460 129h64M460 140h38" stroke="#D5F6FF" stroke-linecap="round" stroke-width="4"/>
+  <rect x="448" y="167" width="105" height="51" rx="10" fill="#17375D"/>
+  <circle cx="466" cy="192" r="8" fill="#42D9FF"/>
+  <path d="M482 187h54M482 198h39" stroke="#B6D7F7" stroke-linecap="round" stroke-width="4"/>
+  <rect x="448" y="229" width="105" height="51" rx="10" fill="#17375D"/>
+  <circle cx="466" cy="254" r="8" fill="#52D8B1"/>
+  <path d="M482 249h54M482 260h39" stroke="#B6D7F7" stroke-linecap="round" stroke-width="4"/>
+  <path d="M453 307h95" stroke="#29466B" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="480" cy="319" r="6" fill="#42D9FF"/>
+  <circle cx="508" cy="319" r="6" fill="#527294"/>
+  <circle cx="536" cy="319" r="6" fill="#527294"/>
+</svg>

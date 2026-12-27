@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="56" y1="21" x2="588" y2="399" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18365D"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="art" x1="181" y1="82" x2="482" y2="356" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32C8F1"/>
+      <stop offset="1" stop-color="#496DFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <rect x="47" y="51" width="546" height="318" rx="20" fill="#0A172B" stroke="#416184" stroke-width="2"/>
+  <path d="M47 98h546" stroke="#416184"/>
+  <circle cx="72" cy="75" r="6" fill="#FF7187"/>
+  <circle cx="92" cy="75" r="6" fill="#FFC767"/>
+  <circle cx="112" cy="75" r="6" fill="#43D9B3"/>
+  <rect x="70" y="120" width="103" height="225" rx="12" fill="#102541"/>
+  <text x="84" y="146" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="10" font-weight="700">DESIGN KIT</text>
+  <rect x="84" y="163" width="25" height="25" rx="7" fill="#36D0F4"/>
+  <rect x="119" y="163" width="25" height="25" rx="7" fill="#477AFF"/>
+  <rect x="84" y="199" width="25" height="25" rx="7" fill="#55D6B2"/>
+  <rect x="119" y="199" width="25" height="25" rx="7" fill="#F2B84B"/>
+  <path d="M84 247h69M84 263h55M84 288h69M84 304h48M84 329h64" stroke="#55789E" stroke-linecap="round" stroke-width="5"/>
+  <rect x="193" y="120" width="241" height="225" rx="12" fill="#102541"/>
+  <rect x="209" y="137" width="208" height="33" rx="8" fill="#183D68"/>
+  <circle cx="228" cy="153" r="7" fill="#42D9FF"/>
+  <path d="M245 153h90M370 153h31" stroke="#B7D9F6" stroke-linecap="round" stroke-width="5"/>
+  <rect x="209" y="184" width="95" height="142" rx="9" fill="url(#art)" fill-opacity=".2"/>
+  <rect x="220" y="196" width="73" height="44" rx="7" fill="url(#art)"/>
+  <path d="M220 253h71M220 266h58M220 286h71M220 299h44" stroke="#7EA3C7" stroke-linecap="round" stroke-width="5"/>
+  <rect x="314" y="184" width="103" height="65" rx="9" fill="#193A61"/>
+  <circle cx="339" cy="215" r="14" fill="#24639A"/>
+  <path d="M365 208h39M365 220h31" stroke="#A8C6E5" stroke-linecap="round" stroke-width="5"/>
+  <rect x="314" y="260" width="103" height="66" rx="9" fill="#193A61"/>
+  <path d="M327 285h75M327 299h54M327 313h65" stroke="#7EA3C7" stroke-linecap="round" stroke-width="5"/>
+  <rect x="454" y="120" width="115" height="225" rx="12" fill="#102541"/>
+  <text x="469" y="146" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="10" font-weight="700">USER FLOW</text>
+  <circle cx="510" cy="180" r="13" fill="#193F69" stroke="#42D9FF" stroke-width="2"/>
+  <circle cx="510" cy="235" r="13" fill="#193F69" stroke="#477AFF" stroke-width="2"/>
+  <circle cx="510" cy="290" r="13" fill="#193F69" stroke="#55D6B2" stroke-width="2"/>
+  <path d="M510 193v29m0 26v29" stroke="#7798BA" stroke-dasharray="4 5" stroke-width="2"/>
+  <path d="m505 180 5 5 9-10m-9 60 5 5 9-10m-9 60 5 5 9-10" stroke="#DDF6FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>

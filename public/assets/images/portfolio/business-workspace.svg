@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07172c"/>
+      <stop offset="1" stop-color="#12345d"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#00c2ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#277cff" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#277cff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#020918" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="807" cy="86" r="260" fill="url(#glow)"/>
+  <g filter="url(#shadow)">
+    <rect x="86" y="66" width="788" height="466" rx="25" fill="#0b1c34" stroke="#89caff" stroke-opacity=".38"/>
+    <rect x="86" y="66" width="183" height="466" rx="25" fill="#0d2545"/>
+    <path d="M246 66h23v466h-23z" fill="#0d2545"/>
+    <circle cx="124" cy="107" r="15" fill="url(#blue)"/>
+    <text x="151" y="112" fill="#f4f9ff" font-family="Arial,sans-serif" font-size="14" font-weight="700">WORKSPACE</text>
+    <rect x="108" y="158" width="137" height="36" rx="10" fill="#2563eb" fill-opacity=".3"/>
+    <rect x="121" y="170" width="13" height="12" rx="3" fill="#68d9ff"/>
+    <rect x="144" y="171" width="70" height="8" rx="4" fill="#f0f7ff"/>
+    <g fill="#90aaca">
+      <rect x="121" y="220" width="13" height="12" rx="3"/><rect x="144" y="222" width="72" height="8" rx="4"/>
+      <rect x="121" y="263" width="13" height="12" rx="3"/><rect x="144" y="265" width="80" height="8" rx="4"/>
+      <rect x="121" y="306" width="13" height="12" rx="3"/><rect x="144" y="308" width="59" height="8" rx="4"/>
+    </g>
+    <text x="300" y="112" fill="#f4f9ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">Business at a glance</text>
+    <text x="300" y="136" fill="#9cb7d4" font-family="Arial,sans-serif" font-size="12">ILLUSTRATIVE MANAGEMENT WORKSPACE</text>
+    <g>
+      <rect x="300" y="161" width="158" height="91" rx="15" fill="#112d50" stroke="#8ac4ff" stroke-opacity=".2"/>
+      <rect x="473" y="161" width="158" height="91" rx="15" fill="#112d50" stroke="#8ac4ff" stroke-opacity=".2"/>
+      <rect x="646" y="161" width="198" height="91" rx="15" fill="#112d50" stroke="#8ac4ff" stroke-opacity=".2"/>
+      <text x="319" y="190" fill="#9eb8d4" font-family="Arial,sans-serif" font-size="11">ACTIVE TASKS</text>
+      <text x="319" y="230" fill="#f8fbff" font-family="Arial,sans-serif" font-size="29" font-weight="700">18</text>
+      <text x="492" y="190" fill="#9eb8d4" font-family="Arial,sans-serif" font-size="11">TEAM MEMBERS</text>
+      <text x="492" y="230" fill="#f8fbff" font-family="Arial,sans-serif" font-size="29" font-weight="700">12</text>
+      <text x="665" y="190" fill="#9eb8d4" font-family="Arial,sans-serif" font-size="11">UPCOMING MILESTONE</text>
+      <text x="665" y="225" fill="#f8fbff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Quarterly review</text>
+    </g>
+    <rect x="300" y="273" width="332" height="226" rx="16" fill="#0e2645" stroke="#8ac4ff" stroke-opacity=".2"/>
+    <text x="322" y="307" fill="#eff7ff" font-family="Arial,sans-serif" font-size="14" font-weight="700">Workload overview</text>
+    <g stroke="#91acd0" stroke-opacity=".18">
+      <path d="M327 353h280M327 394h280M327 435h280M327 476h280"/>
+    </g>
+    <g>
+      <rect x="350" y="411" width="24" height="65" rx="6" fill="#2563eb"/>
+      <rect x="394" y="380" width="24" height="96" rx="6" fill="#287fe9"/>
+      <rect x="438" y="394" width="24" height="82" rx="6" fill="#219ce9"/>
+      <rect x="482" y="351" width="24" height="125" rx="6" fill="#20afe9"/>
+      <rect x="526" y="368" width="24" height="108" rx="6" fill="#19c2e3"/>
+      <rect x="570" y="336" width="24" height="140" rx="6" fill="#00c2ff"/>
+    </g>
+    <rect x="650" y="273" width="194" height="226" rx="16" fill="#0e2645" stroke="#8ac4ff" stroke-opacity=".2"/>
+    <text x="671" y="307" fill="#eff7ff" font-family="Arial,sans-serif" font-size="14" font-weight="700">Quick access</text>
+    <g>
+      <rect x="671" y="330" width="151" height="42" rx="10" fill="#163554"/>
+      <circle cx="691" cy="351" r="9" fill="#2563eb"/>
+      <rect x="710" y="347" width="78" height="7" rx="4" fill="#c9ddef"/>
+      <rect x="671" y="382" width="151" height="42" rx="10" fill="#163554"/>
+      <circle cx="691" cy="403" r="9" fill="#00abc9"/>
+      <rect x="710" y="399" width="87" height="7" rx="4" fill="#c9ddef"/>
+      <rect x="671" y="434" width="151" height="42" rx="10" fill="#163554"/>
+      <circle cx="691" cy="455" r="9" fill="#4a8cff"/>
+      <rect x="710" y="451" width="74" height="7" rx="4" fill="#c9ddef"/>
+    </g>
+  </g>
+  <text x="88" y="570" fill="#94aec8" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">BUSINESS MANAGEMENT CONCEPT • NOT A LIVE PRODUCT</text>
+</svg>

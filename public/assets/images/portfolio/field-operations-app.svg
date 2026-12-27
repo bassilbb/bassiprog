@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#08172d"/>
+      <stop offset=".55" stop-color="#13274c"/>
+      <stop offset="1" stop-color="#243b76"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#00c2ff"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop stop-color="#00c2ff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#00c2ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#020817" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="480" cy="285" r="310" fill="url(#orb)"/>
+  <g fill="none" stroke="#90cfff" stroke-opacity=".22" stroke-width="2">
+    <path d="M48 425c119-99 227-99 337 0s222 100 527-41"/>
+    <path d="M32 472c124-72 224-71 335 13s210 80 558-70"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="154" y="105" width="239" height="410" rx="38" fill="#07101e" stroke="#8acbff" stroke-opacity=".45" stroke-width="2"/>
+    <rect x="166" y="120" width="215" height="381" rx="29" fill="#f7fbff"/>
+    <rect x="231" y="129" width="86" height="9" rx="5" fill="#c7d2df"/>
+    <text x="187" y="174" fill="#122843" font-family="Arial,sans-serif" font-size="18" font-weight="700">Good morning</text>
+    <text x="187" y="195" fill="#6c7d91" font-family="Arial,sans-serif" font-size="11">Your workday at a glance</text>
+    <rect x="184" y="213" width="179" height="86" rx="15" fill="url(#cyan)"/>
+    <text x="201" y="240" fill="#e8f7ff" font-family="Arial,sans-serif" font-size="11">TODAY'S ASSIGNMENTS</text>
+    <text x="201" y="278" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700">04</text>
+    <rect x="184" y="315" width="179" height="64" rx="13" fill="#fff" stroke="#dbe5ef"/>
+    <circle cx="207" cy="347" r="12" fill="#e1f3ff"/>
+    <path d="M202 347l4 4 7-9" fill="none" stroke="#1684da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="228" y="343" fill="#20354f" font-family="Arial,sans-serif" font-size="12" font-weight="700">Site inspection</text>
+    <text x="228" y="361" fill="#7c8da2" font-family="Arial,sans-serif" font-size="10">North district • 9:30 AM</text>
+    <rect x="184" y="391" width="179" height="64" rx="13" fill="#fff" stroke="#dbe5ef"/>
+    <circle cx="207" cy="423" r="12" fill="#e1f3ff"/>
+    <path d="M202 423l4 4 7-9" fill="none" stroke="#1684da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="228" y="419" fill="#20354f" font-family="Arial,sans-serif" font-size="12" font-weight="700">Equipment check</text>
+    <text x="228" y="437" fill="#7c8da2" font-family="Arial,sans-serif" font-size="10">Central site • 11:00 AM</text>
+    <rect x="184" y="468" width="179" height="17" rx="8" fill="#e5edf5"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="423" y="151" width="437" height="327" rx="24" fill="#0c1e39" stroke="#9bd8ff" stroke-opacity=".35"/>
+    <text x="455" y="192" fill="#f3f9ff" font-family="Arial,sans-serif" font-size="19" font-weight="700">Field team activity</text>
+    <text x="455" y="215" fill="#9ab4d1" font-family="Arial,sans-serif" font-size="11">ILLUSTRATIVE APP AND SERVICE CONCEPT</text>
+    <path d="M487 301h300M487 382h300" stroke="#6582a6" stroke-opacity=".3" stroke-width="2" stroke-dasharray="6 8"/>
+    <g>
+      <circle cx="508" cy="301" r="26" fill="#12396b" stroke="#2ea7f2" stroke-width="2"/>
+      <circle cx="637" cy="301" r="26" fill="#12396b" stroke="#2ea7f2" stroke-width="2"/>
+      <circle cx="766" cy="301" r="26" fill="url(#cyan)"/>
+      <circle cx="508" cy="382" r="26" fill="#12396b" stroke="#2ea7f2" stroke-width="2"/>
+      <circle cx="637" cy="382" r="26" fill="#12396b" stroke="#2ea7f2" stroke-width="2"/>
+      <circle cx="766" cy="382" r="26" fill="#12396b" stroke="#2ea7f2" stroke-width="2"/>
+      <g fill="#dcedff">
+        <circle cx="508" cy="295" r="7"/><path d="M493 315c2-9 8-13 15-13s13 4 15 13" fill="none" stroke="#dcedff" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="637" cy="295" r="7"/><path d="M622 315c2-9 8-13 15-13s13 4 15 13" fill="none" stroke="#dcedff" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="766" cy="295" r="7"/><path d="M751 315c2-9 8-13 15-13s13 4 15 13" fill="none" stroke="#dcedff" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g>
+    <text x="477" y="447" fill="#c7dcf3" font-family="Arial,sans-serif" font-size="12">Assigned</text>
+    <text x="615" y="447" fill="#c7dcf3" font-family="Arial,sans-serif" font-size="12">In progress</text>
+    <text x="752" y="447" fill="#c7dcf3" font-family="Arial,sans-serif" font-size="12">Updated</text>
+  </g>
+  <text x="74" y="567" fill="#9ab4d1" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">MOBILE FIELD OPERATIONS • ILLUSTRATIVE SAMPLE</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#08172c"/>
+      <stop offset="1" stop-color="#102c57"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#00c2ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#00c2ff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#00c2ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="780" cy="82" r="290" fill="url(#glow)"/>
+  <g opacity=".12" stroke="#8ccaff">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M80 0v600M160 0v600M240 0v600M320 0v600M400 0v600M480 0v600M560 0v600M640 0v600M720 0v600M800 0v600M880 0v600"/>
+  </g>
+  <rect x="72" y="58" width="816" height="484" rx="26" fill="#091a31" stroke="#6daaff" stroke-opacity=".38"/>
+  <rect x="72" y="58" width="176" height="484" rx="26" fill="#0c2343"/>
+  <path d="M222 58h26v484h-26z" fill="#0c2343"/>
+  <circle cx="108" cy="101" r="16" fill="url(#accent)"/>
+  <text x="137" y="106" fill="#eef7ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">OPS / CONCEPT</text>
+  <rect x="95" y="151" width="126" height="38" rx="11" fill="#2563eb" fill-opacity=".26"/>
+  <rect x="108" y="163" width="12" height="12" rx="3" fill="#50d5ff"/>
+  <rect x="130" y="163" width="72" height="9" rx="4" fill="#d5e8ff" fill-opacity=".82"/>
+  <g fill="#8ca9c8">
+    <rect x="108" y="220" width="13" height="13" rx="4"/>
+    <rect x="132" y="222" width="70" height="8" rx="4"/>
+    <rect x="108" y="266" width="13" height="13" rx="4"/>
+    <rect x="132" y="268" width="58" height="8" rx="4"/>
+    <rect x="108" y="312" width="13" height="13" rx="4"/>
+    <rect x="132" y="314" width="75" height="8" rx="4"/>
+  </g>
+  <text x="280" y="111" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Operations overview</text>
+  <text x="280" y="137" fill="#9db7d4" font-family="Arial,sans-serif" font-size="13">ILLUSTRATIVE SAMPLE • WORKFLOW CONCEPT</text>
+  <g>
+    <rect x="280" y="165" width="170" height="88" rx="15" fill="#112d50" stroke="#7ab7ff" stroke-opacity=".18"/>
+    <rect x="468" y="165" width="170" height="88" rx="15" fill="#112d50" stroke="#7ab7ff" stroke-opacity=".18"/>
+    <rect x="656" y="165" width="198" height="88" rx="15" fill="#112d50" stroke="#7ab7ff" stroke-opacity=".18"/>
+    <text x="300" y="194" fill="#9db7d4" font-family="Arial,sans-serif" font-size="12">OPEN WORKFLOWS</text>
+    <text x="300" y="231" fill="#f6fbff" font-family="Arial,sans-serif" font-size="29" font-weight="700">24</text>
+    <text x="488" y="194" fill="#9db7d4" font-family="Arial,sans-serif" font-size="12">IN REVIEW</text>
+    <text x="488" y="231" fill="#f6fbff" font-family="Arial,sans-serif" font-size="29" font-weight="700">08</text>
+    <text x="676" y="194" fill="#9db7d4" font-family="Arial,sans-serif" font-size="12">COMPLETED THIS WEEK</text>
+    <text x="676" y="231" fill="#f6fbff" font-family="Arial,sans-serif" font-size="29" font-weight="700">36</text>
+  </g>
+  <rect x="280" y="274" width="574" height="222" rx="17" fill="#0c2341" stroke="#7ab7ff" stroke-opacity=".18"/>
+  <text x="303" y="306" fill="#eef7ff" font-family="Arial,sans-serif" font-size="15" font-weight="700">Team activity</text>
+  <g stroke="#91acd0" stroke-opacity=".16">
+    <path d="M310 352h520M310 392h520M310 432h520M310 472h520"/>
+  </g>
+  <path d="M315 445C365 430 378 365 428 384S491 425 532 382 590 365 630 395 690 424 727 362 784 379 822 335" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#4dd8ff" stroke="#0c2341" stroke-width="4">
+    <circle cx="428" cy="384" r="7"/><circle cx="532" cy="382" r="7"/><circle cx="630" cy="395" r="7"/><circle cx="727" cy="362" r="7"/><circle cx="822" cy="335" r="7"/>
+  </g>
+  <text x="78" y="575" fill="#8ca9c8" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">BASSIPROG • ILLUSTRATIVE INTERFACE CONCEPT</text>
+</svg>

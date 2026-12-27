@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="28" x2="592" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102B50"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="110" y1="110" x2="478" y2="346" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42D9FF"/>
+      <stop offset="1" stop-color="#3976FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <path d="M0 318C105 285 157 355 260 316s171-45 380 10v94H0v-102Z" fill="#0B2140"/>
+  <rect x="44" y="46" width="552" height="326" rx="20" fill="#0A172B" stroke="#2B4D77"/>
+  <path d="M44 94h552" stroke="#29466B"/>
+  <circle cx="70" cy="70" r="6" fill="#FF7187"/>
+  <circle cx="91" cy="70" r="6" fill="#FFC767"/>
+  <circle cx="112" cy="70" r="6" fill="#43D9B3"/>
+  <rect x="66" y="116" width="176" height="228" rx="12" fill="#10223C"/>
+  <text x="84" y="145" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="12" font-weight="700">APP MODULES</text>
+  <rect x="82" y="162" width="142" height="31" rx="8" fill="#17375D"/>
+  <circle cx="98" cy="178" r="5" fill="#46D8FF"/>
+  <path d="M112 178h90" stroke="#D7E8FC" stroke-linecap="round" stroke-width="5"/>
+  <path d="M91 216h103M91 239h117M91 262h88M91 299h115M91 322h76" stroke="#416184" stroke-linecap="round" stroke-width="6"/>
+  <rect x="263" y="116" width="307" height="128" rx="12" fill="#10223C"/>
+  <text x="285" y="145" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="12" font-weight="700">SERVICE ARCHITECTURE</text>
+  <rect x="285" y="163" width="75" height="48" rx="9" fill="#183B63" stroke="#3B75BD"/>
+  <rect x="382" y="163" width="75" height="48" rx="9" fill="#183B63" stroke="#3B75BD"/>
+  <rect x="479" y="163" width="68" height="48" rx="9" fill="#17375D" stroke="#44CFF7"/>
+  <path d="M360 187h22m75 0h22" stroke="url(#accent)" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="322" cy="180" r="8" stroke="#42D9FF" stroke-width="2"/>
+  <path d="M413 180h13m-13 9h30" stroke="#B6D7F7" stroke-linecap="round" stroke-width="3"/>
+  <path d="m502 184 8 8 16-18" stroke="#42D9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <rect x="263" y="260" width="307" height="84" rx="12" fill="#0D1D35"/>
+  <text x="285" y="284" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="11" font-weight="700">DEPLOYMENT PIPELINE</text>
+  <path d="M290 314h245" stroke="#29466B" stroke-linecap="round" stroke-width="5"/>
+  <path d="M290 314h187" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="290" cy="314" r="8" fill="#42D9FF"/>
+  <circle cx="385" cy="314" r="8" fill="#42D9FF"/>
+  <circle cx="477" cy="314" r="8" fill="#42D9FF"/>
+  <circle cx="535" cy="314" r="8" fill="#315174"/>
+</svg>

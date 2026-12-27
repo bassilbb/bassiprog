@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="53" y1="24" x2="584" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17365F"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="road" x1="114" y1="299" x2="544" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38D1F5"/>
+      <stop offset="1" stop-color="#4B73FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <path d="M0 334c120-38 176-23 289-42 96-16 205-70 351-55v183H0V334Z" fill="#0A1B33"/>
+  <rect x="43" y="51" width="254" height="250" rx="17" fill="#0B172B" stroke="#416184" stroke-width="2"/>
+  <text x="66" y="81" fill="#9CB6D8" font-family="Arial, sans-serif" font-size="12" font-weight="700">CURRENT SYSTEMS</text>
+  <rect x="66" y="101" width="86" height="57" rx="10" fill="#163456" stroke="#315B88"/>
+  <rect x="183" y="101" width="86" height="57" rx="10" fill="#163456" stroke="#315B88"/>
+  <rect x="66" y="181" width="86" height="57" rx="10" fill="#163456" stroke="#315B88"/>
+  <rect x="183" y="181" width="86" height="57" rx="10" fill="#163456" stroke="#315B88"/>
+  <circle cx="109" cy="122" r="8" fill="#42D9FF"/>
+  <circle cx="226" cy="122" r="8" fill="#55D6B2"/>
+  <circle cx="109" cy="202" r="8" fill="#477AFF"/>
+  <circle cx="226" cy="202" r="8" fill="#F0B852"/>
+  <path d="M85 143h48m70 0h48M85 222h48m70 0h48" stroke="#93B3D2" stroke-linecap="round" stroke-width="4"/>
+  <path d="M155 130h27m-27 79h27m-72 29v23m117-23v23m-117 0h117" stroke="#496B8F" stroke-dasharray="4 5" stroke-width="2"/>
+  <path d="m317 213 68-42 47 26 70-68" stroke="url(#road)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="317" cy="213" r="9" fill="#42D9FF"/>
+  <circle cx="385" cy="171" r="9" fill="#42D9FF"/>
+  <circle cx="432" cy="197" r="9" fill="#42D9FF"/>
+  <circle cx="502" cy="129" r="9" fill="#42D9FF"/>
+  <rect x="332" y="267" width="236" height="86" rx="15" fill="#0F2340" stroke="#315B88"/>
+  <text x="354" y="293" fill="#AFC6DF" font-family="Arial, sans-serif" font-size="11" font-weight="700">RECOMMENDED ROADMAP</text>
+  <path d="M358 322h169" stroke="#315174" stroke-linecap="round" stroke-width="4"/>
+  <path d="M358 322h111" stroke="url(#road)" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="358" cy="322" r="7" fill="#42D9FF"/>
+  <circle cx="414" cy="322" r="7" fill="#42D9FF"/>
+  <circle cx="469" cy="322" r="7" fill="#42D9FF"/>
+  <circle cx="527" cy="322" r="7" fill="#315174"/>
+  <text x="354" y="342" fill="#7898B8" font-family="Arial, sans-serif" font-size="9">ASSESS</text>
+  <text x="410" y="342" fill="#7898B8" font-family="Arial, sans-serif" font-size="9">PRIORITISE</text>
+  <text x="470" y="342" fill="#7898B8" font-family="Arial, sans-serif" font-size="9">DELIVER</text>
+</svg>
